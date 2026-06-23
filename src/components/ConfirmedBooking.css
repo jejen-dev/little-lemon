@@ -1,0 +1,29 @@
+.confirmed-section {
+    max-width: 500px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: #f0f9f0;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.confirmed-section h2 {
+    color: #2d6a4f;
+}
+
+.summary {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: left;
+    margin: 1.5rem 0;
+}
+
+.home-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #495e57;
+    font-weight: bold;
+    text-decoration: none;
+}
