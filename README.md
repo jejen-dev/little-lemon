@@ -1,4 +1,6 @@
-# Little Lemon Booking App
+# Little Lemon Booking App 
+
+[LIVE DEMO](https://little-lemon-rho-pied.vercel.app/)
 
 A simple reservation form built with React for Little Lemon restaurant. This project demonstrates front-end development skills including form handling, validation, API integration, routing, and unit testing.
 
