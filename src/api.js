@@ -1,17 +1,12 @@
-/**
- * Mock API for Little Lemon restaurant
- * Simulates fetching available reservation times and submitting bookings
- */
-
-// Fetch available times based on selected date
 export const fetchAPI = (date) => {
-    // Basic time slots available every day
-    const times = ["17:00", "18:00", "19:00", "20:00", "21:00"];
-    return times;
+    const day = date.getDay();
+    if (day === 0 || day === 6) {
+        return ["16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00"];
+    }
+    return ["17:00", "18:00", "19:00", "20:00", "21:00"];
 };
 
-// Submit reservation data to the server
 export const submitAPI = (formData) => {
-    console.log("Submitting reservation:", formData);
-    return true; // Simulate successful submission
+    console.log("Submitting:", formData);
+    return true;
 };
